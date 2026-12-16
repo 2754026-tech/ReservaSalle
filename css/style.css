@@ -1,0 +1,6 @@
+/* style.css — quelques ajustements par-dessus Bootstrap 5 */
+body { background: #f5f7fb; }
+.creneau { font-size: .8rem; margin: 2px; }
+.carte-salle { transition: box-shadow .2s; }
+.carte-salle:hover { box-shadow: 0 .5rem 1rem rgba(0,0,0,.1); }
+footer { color: #6c757d; font-size: .85rem; }
