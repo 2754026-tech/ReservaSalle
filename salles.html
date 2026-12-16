@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Salles disponibles – RéservaSalle</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <div id="menu"></div>
+  <main class="container">
+    <h1 class="h3 mb-3">Salles disponibles</h1>
+    <form id="formFiltre" class="row g-2 align-items-end mb-4">
+      <div class="col-sm-4">
+        <label for="date" class="form-label">Date</label>
+        <input type="date" id="date" class="form-control" required>
+      </div>
+      <div class="col-sm-4">
+        <label for="capacite" class="form-label">Capacité minimale (optionnel)</label>
+        <input type="number" id="capacite" class="form-control" min="0" placeholder="ex. 6">
+      </div>
+      <div class="col-sm-4">
+        <button class="btn btn-primary w-100" type="submit">Filtrer</button>
+      </div>
+    </form>
+    <div id="listeSalles" class="row g-3"></div>
+  </main>
+  <footer class="container text-center my-4">RéservaSalle · Projet d'équipe · Collège La Cité</footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/modeles.js"></script>
+  <script src="js/bd.js"></script>
+  <script src="js/serviceCourriel.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/gestionnaireReservations.js"></script>
+  <script src="js/pages/salles.js"></script>
+</body>
+</html>
